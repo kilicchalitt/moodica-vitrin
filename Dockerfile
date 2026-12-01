@@ -7,25 +7,25 @@ ARG NODE_IMAGE=node:24-alpine
 
 # ---- Arayüz betikleri (TypeScript + Vite) — Node yalnızca bu aşamada, son imajda yok ----
 FROM ${NODE_IMAGE} AS client
-WORKDIR /src/bitirme/bitirme/ClientApp
-COPY bitirme/bitirme/ClientApp/package.json bitirme/bitirme/ClientApp/package-lock.json ./
+WORKDIR /source/src/Moodica.Web/ClientApp
+COPY src/Moodica.Web/ClientApp/package.json src/Moodica.Web/ClientApp/package-lock.json ./
 RUN npm ci --no-fund --no-audit
-COPY bitirme/bitirme/ClientApp/ ./
-# Çıktı: /src/bitirme/bitirme/wwwroot/dist
+COPY src/Moodica.Web/ClientApp/ ./
+# Çıktı: /source/src/Moodica.Web/wwwroot/dist
 RUN npm run build
 
 # ---- Derleme aşaması ----
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
-WORKDIR /src
+WORKDIR /source
 
 # Önce yalnızca proje dosyası kopyalanır: paketler değişmedikçe restore katmanı önbellekten gelir.
-COPY bitirme/bitirme/bitirme.csproj bitirme/bitirme/
-RUN dotnet restore bitirme/bitirme/bitirme.csproj
+COPY src/Moodica.Web/Moodica.Web.csproj src/Moodica.Web/
+RUN dotnet restore src/Moodica.Web/Moodica.Web.csproj
 
-COPY bitirme/bitirme/ bitirme/bitirme/
-COPY --from=client /src/bitirme/bitirme/wwwroot/dist bitirme/bitirme/wwwroot/dist
+COPY src/Moodica.Web/ src/Moodica.Web/
+COPY --from=client /source/src/Moodica.Web/wwwroot/dist src/Moodica.Web/wwwroot/dist
 # Betikler client aşamasında derlendi; SDK imajında Node yok.
-RUN dotnet publish bitirme/bitirme/bitirme.csproj --configuration Release --no-restore --output /app -p:SkipClientBuild=true
+RUN dotnet publish src/Moodica.Web/Moodica.Web.csproj --configuration Release --no-restore --output /app -p:SkipClientBuild=true
 
 # ---- Çalışma aşaması (yalnızca çalışma zamanı, SDK yok) ----
 FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS final
@@ -37,4 +37,4 @@ COPY --from=build /app .
 RUN mkdir -p /app/App_Data && chown $APP_UID /app/App_Data
 # Uygulama root yerine imajın hazır, yetkisiz kullanıcısıyla çalışır.
 USER $APP_UID
-ENTRYPOINT ["dotnet", "bitirme.dll"]
+ENTRYPOINT ["dotnet", "Moodica.Web.dll"]

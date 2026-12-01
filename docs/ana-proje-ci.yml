@@ -31,21 +31,21 @@ jobs:
         with:
           node-version: '24'
           cache: npm
-          cache-dependency-path: bitirme/bitirme/ClientApp/package-lock.json
+          cache-dependency-path: src/Moodica.Web/ClientApp/package-lock.json
 
       # Arayüz betikleri: tür denetimi ve testler (derlemeyi dotnet build yapar).
       - name: Arayüz testleri
-        working-directory: bitirme/bitirme/ClientApp
+        working-directory: src/Moodica.Web/ClientApp
         run: |
           npm ci --no-fund --no-audit
           npm run typecheck
           npm test
 
       - name: Paketleri indir
-        run: dotnet restore bitirme/bitirme.sln
+        run: dotnet restore Moodica.sln
 
       - name: Derle
-        run: dotnet build bitirme/bitirme.sln --configuration Release --no-restore
+        run: dotnet build Moodica.sln --configuration Release --no-restore
 
       # Entegrasyon testlerinin PostgreSQL'i: Docker Hub'ın anonim çekme sınırı (429) GitHub sunucularında sık doluyor;
       # aynı resmî imaj aynalardan çekilir (yerelde Docker Hub kullanılır): önce AWS ECR Public, o da kota/hız sınırı
@@ -67,7 +67,7 @@ jobs:
           # Testcontainers'ın temizlik yardımcısı (Ryuk) da Docker Hub'dan çekiliyor; CI sunucusu her çalışmada sıfırdan
           # kurulduğu için gereksiz, kapatılır (container'lar testler bitince fabrikada zaten kapatılır).
           TESTCONTAINERS_RYUK_DISABLED: 'true'
-        run: dotnet test --solution bitirme/bitirme.sln --configuration Release --no-build
+        run: dotnet test --solution Moodica.sln --configuration Release --no-build
 
   # Vitrin (docs/VITRIN.md): dışa aktarım ve eşitleme betiklerinin testleri; gerçek izin listesindeki her dosya bugün temiz
   # mi (ihlal vitrine gitmeden burada yakalanır).
