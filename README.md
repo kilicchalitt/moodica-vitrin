@@ -77,16 +77,16 @@ flowchart LR
 
 ## Sonuçlar
 
-Aşağıdaki sayılar ana projenin test ve CI çalıştırmalarından alınmıştır (29 Ekim 2026):
+Aşağıdaki sayılar ana projenin test ve CI çalıştırmalarından alınmıştır (22 Aralık 2026):
 
 | Ölçüm | Sonuç |
 | --- | --- |
-| Birim testleri (.NET, xUnit v3) | 886 / 886 geçti |
+| Birim testleri (.NET, xUnit v3) | 885 / 885 geçti |
 | Entegrasyon testleri (gerçek PostgreSQL, HTTP) | 211 / 211 geçti |
 | Arayüz testleri (TypeScript, Vitest) | 25 / 25 geçti |
-| Vitrin dışa aktarım testleri (pytest) | 48 / 48 geçti |
+| Vitrin betiklerinin testleri (pytest) | 65 / 65 geçti |
 | CI (derleme, bütün testler, Docker imajı) | Her gönderimde; `main` yeşil |
-| Arayüz dilleri | Türkçe, İngilizce (1.298 metin) |
+| Arayüz dilleri | Türkçe, İngilizce (1.300 metin) |
 
 ## Teknoloji
 
