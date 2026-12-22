@@ -4,8 +4,8 @@
 
 Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; elle düzenlenmez.
 
-- Kaynak commit: `44105f839e4f5c9933a42a81050dc02639d3f0f9`
-- Kaynak commit tarihi: 2026-12-22T03:30:37+03:00
+- Kaynak commit: `b2daf80c7e4395113db4b526ca8e870d63d21b0a`
+- Kaynak commit tarihi: 2026-12-22T14:50:28+03:00
 - Dosya sayısı: 62
 
 | Dosya | SHA-256 |
@@ -13,7 +13,7 @@ Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; e
 | `.github/scripts/baglanti_denetimi.py` | `104db44de8af5f26c7683fbdcceb7c5fd8deb203ea13d98df0eecd066600e83e` |
 | `.github/workflows/vitrin-ci.yml` | `e771e258167cc258c1597305016d553d8084f2bd4d6a8a8c2cb7fb5603b9b55c` |
 | `.markdownlint-cli2.jsonc` | `9e0e6f487e90a6594f105136d8bbbea7769a0180e0a35e27ae4be8ba1f47b3d6` |
-| `Dockerfile` | `c7a5f285dcf7f34387e6723d241463c8c3e2322bba6bbc8f31a4c8fbe02481c1` |
+| `Dockerfile` | `4a5b5eae267b9742ea735e8e1e617710032de26a6f763f8211b535f2645d37f8` |
 | `LICENSE` | `a76650c80b319661e895c59ac0c3de48f7c3bfa80675c2e1ac52c14ec69dd0f4` |
 | `README.en.md` | `2c110e9358be77993672a7fe679606c5e90154980e4851330de22ad2387c227c` |
 | `README.md` | `6ada9622036a73284ec99d6fc0fb8241b476973870ed6fa4336849a99dd92e96` |

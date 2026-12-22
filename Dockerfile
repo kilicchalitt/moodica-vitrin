@@ -27,7 +27,7 @@ COPY --from=client /source/src/Moodica.Web/wwwroot/dist src/Moodica.Web/wwwroot/
 # Betikler client aşamasında derlendi; SDK imajında Node yok.
 RUN dotnet publish src/Moodica.Web/Moodica.Web.csproj --configuration Release --no-restore --output /app -p:SkipClientBuild=true
 # Kaynak kitap (DECISION-51) yayın çıktısında yoksa imaj derlenmesin; yoksa sayfa ancak sunucuda hata verirdi.
-RUN test -f /app/Resources/Kitap/tr/175.md && test -f /app/Resources/Kitap/en/175.txt && test -f /app/Resources/Kitap/aps-2018.pdf
+RUN test -f /app/Resources/Kitap/tr/340.md && test -f /app/Resources/Kitap/en/340.txt && test -f /app/Resources/Kitap/aps-2024.pdf
 
 # ---- Çalışma aşaması (yalnızca çalışma zamanı, SDK yok) ----
 FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS final
