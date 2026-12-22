@@ -4,8 +4,8 @@
 
 Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; elle düzenlenmez.
 
-- Kaynak commit: `438c16271cf5d7429c5ed13fc9dce43956d72b9f`
-- Kaynak commit tarihi: 2026-12-22T02:00:46+03:00
+- Kaynak commit: `537f57ad0747323edae565fd4f553851979278bb`
+- Kaynak commit tarihi: 2026-12-22T03:30:32+03:00
 - Dosya sayısı: 62
 
 | Dosya | SHA-256 |
@@ -33,7 +33,7 @@ Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; e
 | `src/Moodica.Web/Hubs/HubCultureFilter.cs` | `9b6bf079cee8532127800ab6247deb2e9b899f79e1df5e13248095c5d805b60f` |
 | `src/Moodica.Web/Hubs/NotificationHub.cs` | `d4483146c3b96c639486744a42695d21fe1f4e07f14c7c4bcaddf8a675269b84` |
 | `src/Moodica.Web/Hubs/VideoHub.cs` | `0d2a1f304c876ca4f9a1490dda7e6cf5cf4ff2e828a7e1c8ae4123d36f99cf63` |
-| `src/Moodica.Web/Moodica.Web.csproj` | `24af793445a9911a1fc6c7d6ed7f12d5e61e4237a1572bfd0490dc23f635150a` |
+| `src/Moodica.Web/Moodica.Web.csproj` | `54b7007032d5d01419fa0e01e36b8b09eb3318ca4175f79ce4d6d15a063da4aa` |
 | `src/Moodica.Web/Services/AccountDeletionService.cs` | `f2d6292defc2229acb25a31f682032cb70bc55dbf3b6d50a6e9cabee11996d8c` |
 | `src/Moodica.Web/Services/AdminAccess.cs` | `826f959f1359d12652c6217cce67ac185a62214bf953fc37e6789930a4cf9ab6` |
 | `src/Moodica.Web/Services/AppointmentRules.cs` | `a5f9bc65b7af087f718e4737e58424e1c6929b85e694fd87b17309adc463b216` |
