@@ -57,7 +57,7 @@
   <!-- Kaynak kitap (DECISION-51): sayfalar ve özgün PDF yayın çıktısına da kopyalanır; wwwroot dışında olduğu için yalnızca uzmana açık. -->
   <ItemGroup>
     <None Remove="Resources\Kitap\**" />
-    <Content Include="Resources\Kitap\**" Exclude="@(Content)" />
+    <Content Include="Resources\Kitap\**" Exclude="@(Content)" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>

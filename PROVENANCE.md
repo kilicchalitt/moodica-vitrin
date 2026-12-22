@@ -4,8 +4,8 @@
 
 Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; elle düzenlenmez.
 
-- Kaynak commit: `537f57ad0747323edae565fd4f553851979278bb`
-- Kaynak commit tarihi: 2026-12-22T03:30:32+03:00
+- Kaynak commit: `44105f839e4f5c9933a42a81050dc02639d3f0f9`
+- Kaynak commit tarihi: 2026-12-22T03:30:37+03:00
 - Dosya sayısı: 62
 
 | Dosya | SHA-256 |
@@ -13,7 +13,7 @@ Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; e
 | `.github/scripts/baglanti_denetimi.py` | `104db44de8af5f26c7683fbdcceb7c5fd8deb203ea13d98df0eecd066600e83e` |
 | `.github/workflows/vitrin-ci.yml` | `e771e258167cc258c1597305016d553d8084f2bd4d6a8a8c2cb7fb5603b9b55c` |
 | `.markdownlint-cli2.jsonc` | `9e0e6f487e90a6594f105136d8bbbea7769a0180e0a35e27ae4be8ba1f47b3d6` |
-| `Dockerfile` | `d1ce58a151ac6605e6d1df8df65280ed214d8d072aa0a4f41edd6313470a87b8` |
+| `Dockerfile` | `c7a5f285dcf7f34387e6723d241463c8c3e2322bba6bbc8f31a4c8fbe02481c1` |
 | `LICENSE` | `a76650c80b319661e895c59ac0c3de48f7c3bfa80675c2e1ac52c14ec69dd0f4` |
 | `README.en.md` | `2c110e9358be77993672a7fe679606c5e90154980e4851330de22ad2387c227c` |
 | `README.md` | `6ada9622036a73284ec99d6fc0fb8241b476973870ed6fa4336849a99dd92e96` |
@@ -33,7 +33,7 @@ Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; e
 | `src/Moodica.Web/Hubs/HubCultureFilter.cs` | `9b6bf079cee8532127800ab6247deb2e9b899f79e1df5e13248095c5d805b60f` |
 | `src/Moodica.Web/Hubs/NotificationHub.cs` | `d4483146c3b96c639486744a42695d21fe1f4e07f14c7c4bcaddf8a675269b84` |
 | `src/Moodica.Web/Hubs/VideoHub.cs` | `0d2a1f304c876ca4f9a1490dda7e6cf5cf4ff2e828a7e1c8ae4123d36f99cf63` |
-| `src/Moodica.Web/Moodica.Web.csproj` | `54b7007032d5d01419fa0e01e36b8b09eb3318ca4175f79ce4d6d15a063da4aa` |
+| `src/Moodica.Web/Moodica.Web.csproj` | `b2717d614b0fc816a43e72a70c75bb28b30d3d25a11110f219ad6a54c73f512b` |
 | `src/Moodica.Web/Services/AccountDeletionService.cs` | `f2d6292defc2229acb25a31f682032cb70bc55dbf3b6d50a6e9cabee11996d8c` |
 | `src/Moodica.Web/Services/AdminAccess.cs` | `826f959f1359d12652c6217cce67ac185a62214bf953fc37e6789930a4cf9ab6` |
 | `src/Moodica.Web/Services/AppointmentRules.cs` | `a5f9bc65b7af087f718e4737e58424e1c6929b85e694fd87b17309adc463b216` |
