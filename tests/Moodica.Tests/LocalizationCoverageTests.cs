@@ -131,7 +131,7 @@ public partial class LocalizationCoverageTests
 
     private static string Unescape(string key) => key.Replace("\\\"", "\"").Replace("\\\\", "\\");
 
-    private static string FindAppDirectory()
+    internal static string FindAppDirectory()
     {
         var directory = new DirectoryInfo(AppContext.BaseDirectory);
         while (directory != null && !File.Exists(Path.Combine(directory.FullName, "Moodica.sln")))

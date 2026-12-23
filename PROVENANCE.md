@@ -4,8 +4,8 @@
 
 Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; elle düzenlenmez.
 
-- Kaynak commit: `b2daf80c7e4395113db4b526ca8e870d63d21b0a`
-- Kaynak commit tarihi: 2026-12-22T14:50:28+03:00
+- Kaynak commit: `16dc4e997fdaaf60c5500905ef76c320df1493f1`
+- Kaynak commit tarihi: 2026-12-23T15:19:11+03:00
 - Dosya sayısı: 62
 
 | Dosya | SHA-256 |
@@ -69,6 +69,6 @@ Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; e
 | `tests/Moodica.IntegrationTests/SecurityHeadersTests.cs` | `463a0b3db346ff24447b9909ea7257de12d01a5d9325ea7236fbaf93b2ff53bc` |
 | `tests/Moodica.Tests/ActionAuthorizationTests.cs` | `6324ec53ac6eb21767f456eb24bd48bee3b6a44c969d6edd5101e82fa931283d` |
 | `tests/Moodica.Tests/AppointmentStateRulesTests.cs` | `ca424a2dd020eae34cde1714956f848412d92a48d35e245bca011b36659137c6` |
-| `tests/Moodica.Tests/LocalizationCoverageTests.cs` | `a5dd47389e9c0cc88d0cc8e96ffc538b7cddd02497112639f4175bf88e6b8ec6` |
+| `tests/Moodica.Tests/LocalizationCoverageTests.cs` | `6a70c3dad87ea23e4f75333ceb945fc591dae8aa3234f81537bf22f2602f5717` |
 | `tests/Moodica.Tests/SessionNoteProtectorTests.cs` | `ec64df4a23bef3e593001350a38e51d1ef25d06a2a7e875e403883841b1af543` |
 | `tests/Moodica.Tests/SlotRulesTests.cs` | `2af5d9258673df7f55fbcd5e53809265d5c15a8d96d06dcfe308132e8f553334` |
