@@ -57,6 +57,88 @@ public partial class LocalizationCoverageTests
         Assert.True(missing.Count == 0, "en.json'da karşılığı olmayan metinler: " + string.Join(" | ", missing));
     }
 
+    /// <summary>
+    /// Çeviriden geçmeyen metin: öznitelikte, etiket arasında ya da betik dizesinde Türkçe harf. İngilizce sayfada 10 yerde böyle Türkçe
+    /// kalmıştı (23 Aralık). Uzun hukuki metinler ve yazılar ayrı görünümdedir; konsol iletileri kullanıcıya görünmez.
+    /// </summary>
+    [Theory]
+    [MemberData(nameof(ViewFiles))]
+    public void Views_HaveNoTurkishTextOutsideTranslation(string file)
+    {
+        var source = RazorComment().Replace(File.ReadAllText(Path.Combine(AppDirectory, file)), string.Empty);
+        source = ScriptComment().Replace(source, string.Empty);
+        source = KeyPattern().Replace(source, string.Empty);
+        var raw = RawAttribute().Matches(source).Concat(RawText().Matches(source)).Concat(RawScriptText().Matches(source)).Concat(RawMapping().Matches(source))
+            .Select(m => m.Value.Trim())
+            .Where(t => !AllowedRawTexts.Any(t.Contains))
+            .ToList();
+
+        Assert.True(raw.Count == 0, "çeviriden geçmeyen metinler: " + string.Join(" | ", raw));
+    }
+
+    /// <summary>
+    /// Sunucunun ekrana verdiği cümleler de çeviriden geçmeli ("Randevu zaten bu durumda." İngilizcede Türkçe kalmıştı). Günlük, istisna,
+    /// form doğrulaması (FormModelMessages_HaveAnEnglishVersion) ve gösterilirken çevrilen sabitler ayrıdır.
+    /// </summary>
+    [Theory]
+    [MemberData(nameof(ServerFiles))]
+    public void ServerMessages_AreTranslated(string file)
+    {
+        var raw = File.ReadAllLines(Path.Combine(AppDirectory, file))
+            .Select(line => line.Trim())
+            .Where(line => !line.StartsWith("//") && !NotOnScreen().IsMatch(line) && Sentence().IsMatch(line))
+            .ToList();
+
+        Assert.True(raw.Count == 0, "çeviriden geçmeyen cümleler: " + string.Join(" | ", raw));
+    }
+
+    public static TheoryData<string> ServerFiles() => new(new[] { "Controllers", "Hubs", "Services", "ViewModels", "Models" }
+        .SelectMany(folder => Directory.EnumerateFiles(Path.Combine(AppDirectory, folder), "*.cs", SearchOption.AllDirectories))
+        .Select(f => Path.GetRelativePath(AppDirectory, f))
+        // Kendi metinlerini kendi yolundan çeviren ya da yalnızca Türkçe yazan dosyalar: kitap ve model metinleri, kişisel veri dökümü,
+        // ödeme kuruluşuna giden metinler, ülke ve hata adları.
+        .Where(f => !OwnTexts().IsMatch(f.Replace('\\', '/')))
+        .Order());
+
+    [GeneratedRegex(@"Evidence/|Matching/|Catalog\.cs|PersonalDataExport|Iyzico|PhoneNumberRules|TurkishIdentityErrorDescriber|DataProtectionSetup")]
+    private static partial Regex OwnTexts();
+
+    [GeneratedRegex(@"SiteText\.|\bconst string\b|[Ll]og(?:ger|Warning|Error|Information)|throw new|Exception\(|ErrorMessage|\.Validate\(|LastError|_auditLog|var description =|\{PaymentId\}")]
+    private static partial Regex NotOnScreen();
+
+    [GeneratedRegex(@"""[A-ZÇŞİÖÜĞ][a-zçğıöşü]+ [^""]{8,}[.!?]""")]
+    private static partial Regex Sentence();
+
+    /// <summary>Dil adı kendi dilinde yazılır; randevu durumu betikten sunucuya giden değerdir, görünmez.</summary>
+    private static readonly string[] AllowedRawTexts = ["Türkçe", "data-new-status"];
+
+    public static TheoryData<string> ViewFiles() => new(Directory.EnumerateFiles(Path.Combine(AppDirectory, "Views"), "*.cshtml", SearchOption.AllDirectories)
+        .Select(f => Path.GetRelativePath(AppDirectory, f))
+        .Where(f => !LongText().IsMatch(f.Replace('\\', '/')))
+        .Order());
+
+    [GeneratedRegex(@"Views/(?:Gizlilik/_.*Metni|KendineYardim/Icerik/|.*\.en\.cshtml)")]
+    private static partial Regex LongText();
+
+    [GeneratedRegex(@"@\*.*?\*@|<!--.*?-->", RegexOptions.Singleline)]
+    private static partial Regex RazorComment();
+
+    [GeneratedRegex(@"(?<![:""'])//.*$|console\.\w+\(.*$", RegexOptions.Multiline)]
+    private static partial Regex ScriptComment();
+
+    [GeneratedRegex(@"\b(?:aria-label|title|placeholder|alt)=""[^""]*[ğışçöüĞİŞÇÖÜ][^""]*""")]
+    private static partial Regex RawAttribute();
+
+    /// <summary>Çevrilmeden basılan eşleme: AppointmentStatus.Approved => "Onaylandı". Çevrilerek basılanlar SiteText.Key ile yazılır.</summary>
+    [GeneratedRegex(@"=> ""[^""]*[ğışçöüĞİŞÇÖÜ][^""]*""")]
+    private static partial Regex RawMapping();
+
+    [GeneratedRegex(">[^<>@{};=]*[ğışçöüĞİŞÇÖÜ][^<>@{};=]*<")]
+    private static partial Regex RawText();
+
+    [GeneratedRegex("'[^'<>\\n]*[ğışçöüĞİŞÇÖÜ][^'<>\\n]*'")]
+    private static partial Regex RawScriptText();
+
     [Fact]
     public void EnglishTexts_KeepTheSamePlaceholders()
     {

@@ -22,7 +22,7 @@ namespace Moodica.Services
     public sealed class DataAccessReport
     {
         public const int MaxEntries = 200;
-        public const string PlatformName = "Moodica yönetimi";
+        public static string PlatformName => SiteText.T("Moodica yönetimi");
 
         private readonly AppDbContext _context;
 

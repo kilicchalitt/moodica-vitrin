@@ -4,8 +4,8 @@
 
 Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; elle düzenlenmez.
 
-- Kaynak commit: `16dc4e997fdaaf60c5500905ef76c320df1493f1`
-- Kaynak commit tarihi: 2026-12-23T15:19:11+03:00
+- Kaynak commit: `76e6b34c269985ee540e799e357eb25cc9027d39`
+- Kaynak commit tarihi: 2026-12-23T15:19:13+03:00
 - Dosya sayısı: 62
 
 | Dosya | SHA-256 |
@@ -37,10 +37,10 @@ Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; e
 | `src/Moodica.Web/Services/AccountDeletionService.cs` | `f2d6292defc2229acb25a31f682032cb70bc55dbf3b6d50a6e9cabee11996d8c` |
 | `src/Moodica.Web/Services/AdminAccess.cs` | `826f959f1359d12652c6217cce67ac185a62214bf953fc37e6789930a4cf9ab6` |
 | `src/Moodica.Web/Services/AppointmentRules.cs` | `a5f9bc65b7af087f718e4737e58424e1c6929b85e694fd87b17309adc463b216` |
-| `src/Moodica.Web/Services/AppointmentStateRules.cs` | `c13597e2d87426301609069e6538f8b42609edfe1b786aeab5327e9b63d3156a` |
+| `src/Moodica.Web/Services/AppointmentStateRules.cs` | `a1d9ca38e374adb56ff7acf53f60855793555c49ae6c059a5e5f0844ed574327` |
 | `src/Moodica.Web/Services/ConsentCatalog.cs` | `2868ee1bcf8f5a10f662b90fb7d1c830c9de260d5b4ab43fdd1da37b3d11e586` |
 | `src/Moodica.Web/Services/ConsentService.cs` | `c9d72590cc59259a408761983794a056355bea53690ae8a93904c81c21a75123` |
-| `src/Moodica.Web/Services/DataAccessReport.cs` | `ddd1087ab3a84912f9e1d6242baa070a760df7ec9e3e704af02fe355c2c7d7e8` |
+| `src/Moodica.Web/Services/DataAccessReport.cs` | `15c115c7fd0f03c11a5aa8a65aa45c46ce300837ef01aecd3280bf5a4a02fd08` |
 | `src/Moodica.Web/Services/DataProtectionSetup.cs` | `ec39faedfaed73ca5d1732ef75f236e8ca6b93b61048da1a0763f8315da74ae3` |
 | `src/Moodica.Web/Services/Email/EmailBackgroundWorker.cs` | `e8d04ed482cf9e022c1cf1c793255d2056b4ce4d897cbcabebe219f376c8483c` |
 | `src/Moodica.Web/Services/Email/EmailOutbox.cs` | `7980a01ec30f96bb33b62cc83d988e5a261a049599de490ebab5c13e7323d2c0` |
@@ -69,6 +69,6 @@ Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; e
 | `tests/Moodica.IntegrationTests/SecurityHeadersTests.cs` | `463a0b3db346ff24447b9909ea7257de12d01a5d9325ea7236fbaf93b2ff53bc` |
 | `tests/Moodica.Tests/ActionAuthorizationTests.cs` | `6324ec53ac6eb21767f456eb24bd48bee3b6a44c969d6edd5101e82fa931283d` |
 | `tests/Moodica.Tests/AppointmentStateRulesTests.cs` | `ca424a2dd020eae34cde1714956f848412d92a48d35e245bca011b36659137c6` |
-| `tests/Moodica.Tests/LocalizationCoverageTests.cs` | `6a70c3dad87ea23e4f75333ceb945fc591dae8aa3234f81537bf22f2602f5717` |
+| `tests/Moodica.Tests/LocalizationCoverageTests.cs` | `36118ac9e8da95ce315879a75c6895c84b758bd74e358530101ad3d5040ff23e` |
 | `tests/Moodica.Tests/SessionNoteProtectorTests.cs` | `ec64df4a23bef3e593001350a38e51d1ef25d06a2a7e875e403883841b1af543` |
 | `tests/Moodica.Tests/SlotRulesTests.cs` | `2af5d9258673df7f55fbcd5e53809265d5c15a8d96d06dcfe308132e8f553334` |

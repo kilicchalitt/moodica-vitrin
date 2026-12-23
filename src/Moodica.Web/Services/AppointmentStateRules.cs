@@ -20,7 +20,7 @@ namespace Moodica.Services
             GetBlocker(appointment.Status, AppointmentStatus.Cancelled, AppointmentActor.Patient,
                 appointment.AppointmentDate, nowUtc, reason: null) == null;
 
-        /// <summary>Geçiş yapılamıyorsa nedeni (Türkçe), yapılabiliyorsa null.</summary>
+        /// <summary>Geçiş yapılamıyorsa nedeni (sitenin dilinde), yapılabiliyorsa null.</summary>
         public static string? GetBlocker(
             AppointmentStatus from, AppointmentStatus to, AppointmentActor actor, DateTime startUtc, DateTime nowUtc, string? reason)
         {
@@ -31,7 +31,7 @@ namespace Moodica.Services
 
             if (from == to)
             {
-                return "Randevu zaten bu durumda.";
+                return SiteText.T("Randevu zaten bu durumda.");
             }
 
             // Ödeme bekleyen randevu yalnızca ödeme akışıyla onaylanır veya bırakılır (Faz 6; PaymentService).
