@@ -81,7 +81,7 @@ The figures below come from the main project's test and CI runs (24 December 202
 
 | Measure | Result |
 | --- | --- |
-| Unit tests (.NET, xUnit v3) | 1,214 / 1,214 passed |
+| Unit tests (.NET, xUnit v3) | 1,217 / 1,217 passed |
 | Integration tests (real PostgreSQL, HTTP) | 262 / 262 passed |
 | Front-end tests (TypeScript, Vitest) | 25 / 25 passed |
 | Showcase script tests (pytest) | 65 / 65 passed |

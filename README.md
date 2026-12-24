@@ -81,7 +81,7 @@ Aşağıdaki sayılar ana projenin test ve CI çalıştırmalarından alınmış
 
 | Ölçüm | Sonuç |
 | --- | --- |
-| Birim testleri (.NET, xUnit v3) | 1.214 / 1.214 geçti |
+| Birim testleri (.NET, xUnit v3) | 1.217 / 1.217 geçti |
 | Entegrasyon testleri (gerçek PostgreSQL, HTTP) | 262 / 262 geçti |
 | Arayüz testleri (TypeScript, Vitest) | 25 / 25 geçti |
 | Vitrin betiklerinin testleri (pytest) | 65 / 65 geçti |

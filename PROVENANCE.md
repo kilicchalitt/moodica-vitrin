@@ -4,8 +4,8 @@
 
 Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; elle düzenlenmez.
 
-- Kaynak commit: `3eefbd7b9d0b559e6aba0556780343ac59ecd16a`
-- Kaynak commit tarihi: 2026-12-24T13:19:39+03:00
+- Kaynak commit: `1c8beb86fc16e7063dcd7625b38726f77ec8ea51`
+- Kaynak commit tarihi: 2026-12-24T15:34:14+03:00
 - Dosya sayısı: 62
 
 | Dosya | SHA-256 |
@@ -15,8 +15,8 @@ Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; e
 | `.markdownlint-cli2.jsonc` | `9e0e6f487e90a6594f105136d8bbbea7769a0180e0a35e27ae4be8ba1f47b3d6` |
 | `Dockerfile` | `4a5b5eae267b9742ea735e8e1e617710032de26a6f763f8211b535f2645d37f8` |
 | `LICENSE` | `a76650c80b319661e895c59ac0c3de48f7c3bfa80675c2e1ac52c14ec69dd0f4` |
-| `README.en.md` | `e5817a8ed707d0455cb7d77a5bf022c15546ab4123bc7f174dd5be690ee8fef9` |
-| `README.md` | `fe21bc4e0ec05fa85f635dae60a0d7e7bbf3ca7644543606354ba992e2a0fc7e` |
+| `README.en.md` | `24634e7af464e88bd174a99a40a4282b59c9075b7968674a949b7660c4625ced` |
+| `README.md` | `50528b27f363b8cb8d311eb58e1a32971fe6c92054cc648b574fabb3a354f551` |
 | `deploy/Caddyfile` | `b7e2c80000778c65b686b816bf9a2aa4cbc83d1768bf9eaa47cbc3eb5fe1d18a` |
 | `docs/ana-proje-ci.yml` | `f1047a573782cedcf5b640b8c9b82bf1d63916d23e177c69867f00264a74ea40` |
 | `docs/ekran/ana-sayfa.jpg` | `ac0f3b4a18121ef1602ac6d3fa1a1acaaf01b3cdffca93dbb4abddad03101329` |
