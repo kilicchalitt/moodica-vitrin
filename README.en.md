@@ -77,16 +77,16 @@ The box marked 🔒 is not in this repository.
 
 ## Results
 
-The figures below come from the main project's test and CI runs (22 December 2026):
+The figures below come from the main project's test and CI runs (24 December 2026):
 
 | Measure | Result |
 | --- | --- |
-| Unit tests (.NET, xUnit v3) | 885 / 885 passed |
-| Integration tests (real PostgreSQL, HTTP) | 211 / 211 passed |
+| Unit tests (.NET, xUnit v3) | 1,214 / 1,214 passed |
+| Integration tests (real PostgreSQL, HTTP) | 262 / 262 passed |
 | Front-end tests (TypeScript, Vitest) | 25 / 25 passed |
 | Showcase script tests (pytest) | 65 / 65 passed |
 | CI (build, all tests, Docker image) | On every push; `main` green |
-| Interface languages | Turkish, English (1,300 strings) |
+| Interface languages | Turkish, English (1,427 strings) |
 
 ## Technology
 
