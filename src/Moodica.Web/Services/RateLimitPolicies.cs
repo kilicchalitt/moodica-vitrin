@@ -32,6 +32,9 @@ namespace Moodica.Services
         /// <summary>Şifreli sağlık verisi yazan gönderimler: ihtiyaç analizi anketi, ilerleme ölçümü.</summary>
         public const string Submission = "gonderim";
 
+        /// <summary>Uzmanın kitaba sorusu (yerel dil modeli; hiçbir şey yazılmaz). Modelin tek kullanıcıyla dolmasını önler.</summary>
+        public const string BookQuestion = "kitap-sorusu";
+
         /// <summary>Telefon doğrulama kodu gönderme (ücretli mesaj; kullanıcı başına).</summary>
         public const string PhoneCodeSend = "telefon-kodu";
 
@@ -53,6 +56,7 @@ namespace Moodica.Services
                 AddPolicy(options, AccountEmail, enabled, ClientAddress, permits: 5, TimeSpan.FromMinutes(15));
                 AddPolicy(options, Register, enabled, ClientAddress, permits: 5, TimeSpan.FromHours(1));
                 AddPolicy(options, Submission, enabled, UserOrAddress, permits: 10, TimeSpan.FromHours(1));
+                AddPolicy(options, BookQuestion, enabled, UserOrAddress, permits: 30, TimeSpan.FromMinutes(10));
                 AddPolicy(options, PhoneCodeSend, enabled, UserOrAddress, permits: 3, TimeSpan.FromMinutes(15));
                 AddPolicy(options, PhoneCodeVerify, enabled, UserOrAddress, permits: 10, TimeSpan.FromMinutes(15));
             });

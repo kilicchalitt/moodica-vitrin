@@ -4,8 +4,8 @@
 
 Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; elle düzenlenmez.
 
-- Kaynak commit: `1c8beb86fc16e7063dcd7625b38726f77ec8ea51`
-- Kaynak commit tarihi: 2026-12-24T15:34:14+03:00
+- Kaynak commit: `b9f58066f174bbaf7063616a8f5011d818a1150a`
+- Kaynak commit tarihi: 2026-12-25T11:54:55+03:00
 - Dosya sayısı: 62
 
 | Dosya | SHA-256 |
@@ -56,7 +56,7 @@ Bu depo, private ana projeden `tools/export_public.py` ile otomatik üretilir; e
 | `src/Moodica.Web/Services/Payments/ExchangeRates.cs` | `de075745da2ff5ee2145ce261d48840cb3beb16006b421c87f6a725871cb652b` |
 | `src/Moodica.Web/Services/Payments/IyzicoPaymentProvider.cs` | `c50257eceef2c3f7a63711511d3dbe8108a2fc2666b48921191bead2cd77e672` |
 | `src/Moodica.Web/Services/Payments/PaymentProvider.cs` | `7c6134c81b8ba10c6900f57c386070e4b630babdc6a0366510f3b4eab7eadbf3` |
-| `src/Moodica.Web/Services/RateLimitPolicies.cs` | `29820c70dc6e322c4b730f6a3825479bdea47bbcf20c5e09e6acfee1f93c6457` |
+| `src/Moodica.Web/Services/RateLimitPolicies.cs` | `631eceeeabd1a3f1f6acbc442807d9067f82451e7fd7ad00262a82bff9b317bb` |
 | `src/Moodica.Web/Services/RecoveryCodeHasher.cs` | `5aa3f9be52480828b4c11a3f3a41f980fe7e8493f0c606028fa24f0f1e5b7aa3` |
 | `src/Moodica.Web/Services/ReverseProxySettings.cs` | `c276fcc59bb27b5f77c89eb823b702ee0733f1bb4ccbc1a5874b5bbb5ddf00e9` |
 | `src/Moodica.Web/Services/SecurityHeaders.cs` | `0e43fa3453e7e7d3f426ba2c83b330947ac3ff683aff684653a4fc723ffaf000` |
